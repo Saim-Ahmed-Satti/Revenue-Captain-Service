@@ -239,3 +239,7 @@ For a production deployment handling hundreds of thousands of candidates and com
   - **Structured Logging**: Log in structured JSON format instead of plain text, and forward logs to Elasticsearch, Datadog, or Grafana Loki.
   - **OpenTelemetry Tracing**: Implement OpenTelemetry tracing to track requests as they cross from the API endpoint, through the database, and into background tasks.
   - **Alerts**: Define Grafana/Alertmanager alerts to notify engineers via **PagerDuty** or Slack if the `/health` endpoint reports unhealthy status, if the background worker fails two consecutive runs, or if DLQ messages are generated.
+
+
+### AI Disclosure
+AI was used purely as a rapid boilerplate framework developer to write routine JSON IO structures and mock edge-case conditional loops. The architectural rules, idempotency state locks, and edge-case routing strategies were designed manually from first-principles software discipline.
